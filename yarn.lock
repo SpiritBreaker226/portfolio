@@ -326,70 +326,70 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz#bdb13954851dc43ef5b03992618e0ed5e03c0598"
   integrity sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==
 
-"@sentry/browser-utils@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/browser-utils/-/browser-utils-11.14.0.tgz#981df9bf11f5a2b5817891e2a49a932986b9d647"
-  integrity sha512-QyMFyX9l7vXUCYJ7DoE0Au13oFoOmJLB1XPk0tnq3XI8DYoBUP8i1I32xtVJ9O0XR2r2Kc/e3RIKY3Bxl2/BAw==
+"@sentry/browser-utils@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/browser-utils/-/browser-utils-11.17.0.tgz#00973e0c05564e763eef2105d3b1897e773236ea"
+  integrity sha512-+0JIKG68z7ziTiCbtgX0H6jsUNvEruyforiQ3rOebW9k52j6RK2X6vlcDByPMzQW/w/AI2WryswnYU4sCL+xBA==
   dependencies:
-    "@sentry/conventions" "^0.33.0"
-    "@sentry/core" "11.14.0"
+    "@sentry/conventions" "^0.35.0"
+    "@sentry/core" "11.17.0"
     web-vitals "^6.2.3"
 
-"@sentry/browser@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/browser/-/browser-11.14.0.tgz#86f330884f900849e30e872d01efbce782db52c9"
-  integrity sha512-LqcMvAv6FOoJW7hB1kXT1vQqbm1+FZjFm5ZyWE2CUR7hO6rEY+qyUMoCdBgPiJRYVJMWau6wp5BRowWqvoSAeA==
+"@sentry/browser@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/browser/-/browser-11.17.0.tgz#f13c76c6f4437dcfdfac6f8aea18e9b3a640c73d"
+  integrity sha512-6zxDfbpb2qgsgiAIkgRx+QuF3EFowEHEwf1tcx2WSrbn8VJ2ViUN4OUOFpB525vJaiOou2MwOxbw80FBQpOkvA==
   dependencies:
-    "@sentry/browser-utils" "11.14.0"
-    "@sentry/conventions" "^0.33.0"
-    "@sentry/core" "11.14.0"
-    "@sentry/feedback" "11.14.0"
-    "@sentry/replay" "11.14.0"
-    "@sentry/replay-canvas" "11.14.0"
+    "@sentry/browser-utils" "11.17.0"
+    "@sentry/conventions" "^0.35.0"
+    "@sentry/core" "11.17.0"
+    "@sentry/feedback" "11.17.0"
+    "@sentry/replay" "11.17.0"
+    "@sentry/replay-canvas" "11.17.0"
 
-"@sentry/conventions@^0.33.0":
-  version "0.33.0"
-  resolved "https://registry.yarnpkg.com/@sentry/conventions/-/conventions-0.33.0.tgz#1e8dea423806a3c730a702f8c7392598fa166bf3"
-  integrity sha512-5aa3g/VOnMoL8yHbfkYIWBYC3BLgMudgRNBTKNMrcMEj1mE9aKIt/CYCG7sasijhiSU4nTcSEzyM2voIVzLCng==
+"@sentry/conventions@^0.35.0":
+  version "0.35.0"
+  resolved "https://registry.yarnpkg.com/@sentry/conventions/-/conventions-0.35.0.tgz#061fa4809b2ff1d05e9d4c30311aa52d63081e76"
+  integrity sha512-bq2ecu6zaBni0gG5bHN9cY7fmUsOW49ntjGZ6VA69PVAa1Uk1NvgF1SdTGoVC0zkqQKziTnxzOs9KuuVlpb26w==
 
-"@sentry/core@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/core/-/core-11.14.0.tgz#deae98e26135780f11b4ec70c48950ddb4093e8f"
-  integrity sha512-toRRdaZnm0anz/4gEkzyZC0yTCvR4R7U+024WQfjCwgklIFaYo9mjIBoElU8MJ1Sske0/RyvA0zltHfra6PvsQ==
+"@sentry/core@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/core/-/core-11.17.0.tgz#056a307e8b2a3f71dc41f145d596bb2772560a06"
+  integrity sha512-Tf9XOBEMeGdZZNaCBzFTk1lN/q9gzSnWtnNRZW9IYtokM99VVfx4wTWVeg6qZ++c6mNybmhUbltnN7b87RqOwQ==
   dependencies:
-    "@sentry/conventions" "^0.33.0"
+    "@sentry/conventions" "^0.35.0"
 
-"@sentry/feedback@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/feedback/-/feedback-11.14.0.tgz#1d56f6434c3d9200d5abd94a95a0f6ed6693b0b2"
-  integrity sha512-g6/UMRie3Cb4GE+0/fmxWmV0dtPDqrsk7298X4DiG1TPSj4EMB7JtTGjLaRCQyRhCHEoL2XfqQDFS2pWdNXOow==
+"@sentry/feedback@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/feedback/-/feedback-11.17.0.tgz#1a0018551fb52314eaff2722493914f42409b5a8"
+  integrity sha512-hLAZZYzWOs8Bc44QyxNzqd5o3/9bM0oV8n9G66qtqOGyxFLgeuwb6LLUeqmnY5tom6unkjSnKtKRIthk+M3KkQ==
   dependencies:
-    "@sentry/core" "11.14.0"
+    "@sentry/core" "11.17.0"
 
-"@sentry/react@^11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/react/-/react-11.14.0.tgz#30ec1b74a76fe3f023d39613c26c379a3686b963"
-  integrity sha512-iGy5UMrwSCwWypAkNLtnY6Shc2WpPsXC4yXv6geJ6+/sJBUs3nCv7A3gNne8+ePxgFKnT3fXrv4kDBpWn8O5Mw==
+"@sentry/react@^11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/react/-/react-11.17.0.tgz#4be4c7badb8dffe452a1812ad5eaa1fc7fda593f"
+  integrity sha512-pXVZTM5nbwKEpdbQRwQvcxFoxGgiKmxI9h3TvnsV0xReE7A0J0ebGfBQvd1JO10mDVx2+rp8mxg0VAJbBPhx2g==
   dependencies:
-    "@sentry/browser" "11.14.0"
-    "@sentry/conventions" "^0.33.0"
-    "@sentry/core" "11.14.0"
+    "@sentry/browser" "11.17.0"
+    "@sentry/conventions" "^0.35.0"
+    "@sentry/core" "11.17.0"
 
-"@sentry/replay-canvas@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/replay-canvas/-/replay-canvas-11.14.0.tgz#e6167e007c0ca54d9b5f7a9c9d8f40ad1803e7ba"
-  integrity sha512-eKkWsIMv/EP2aCGkzuYDSdhCrRD6bc5WhfhFUPTTWcM4s9E+FFUBFZc8CBlIUBNomnPjUg4W0N9gvdg16ungvw==
+"@sentry/replay-canvas@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/replay-canvas/-/replay-canvas-11.17.0.tgz#71bac977a96df3815895bd39b27a5c2870234f85"
+  integrity sha512-pyYzfa+OogDMlh5QWWkaNGXzdbuPXsFhRtiJrcry/9xFsZXESS9FgoaJQgmxjD0TRQKgsRA3oTso4hmnw7rf2g==
   dependencies:
-    "@sentry/core" "11.14.0"
-    "@sentry/replay" "11.14.0"
+    "@sentry/core" "11.17.0"
+    "@sentry/replay" "11.17.0"
 
-"@sentry/replay@11.14.0":
-  version "11.14.0"
-  resolved "https://registry.yarnpkg.com/@sentry/replay/-/replay-11.14.0.tgz#5dfba4bd5f524683dc63e813552f5bcbfec86f42"
-  integrity sha512-qGgTWOmGkSWokXLDung64T2EzQONIQJL1ahtHAd5XF9QvGQG6208sLM6ctXoh1wcyONnoRmVdabjQeY27QSPHA==
+"@sentry/replay@11.17.0":
+  version "11.17.0"
+  resolved "https://registry.yarnpkg.com/@sentry/replay/-/replay-11.17.0.tgz#33d80fe3599919fe14a3061093edd0548adedd89"
+  integrity sha512-TUunibV0YUkcoVNRBPbY171n4yDn6OqZjzmDqWyZfl7vBchnglslwj4CkBaHyQfZJMfytx5Uput6vlqnfkLJCw==
   dependencies:
-    "@sentry/browser-utils" "11.14.0"
-    "@sentry/core" "11.14.0"
+    "@sentry/browser-utils" "11.17.0"
+    "@sentry/core" "11.17.0"
 
 "@standard-schema/spec@^1.1.0":
   version "1.1.0"
